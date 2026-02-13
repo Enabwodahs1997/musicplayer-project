@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Interacting</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="player">
+      <h1 class="player__title">Doubly Linked Playlist</h1>
+      <section class="player__display" aria-live="polite">
+        <p id="statusText" class="player__status">Loading...</p>
+      </section>
+      <section class="player__controls" aria-label="Player controls">
+        <button id="prevBtn" class="btn" type="button">Previous</button>
+        <button id="playBtn" class="btn btn--primary" type="button">Play</button>
+        <button id="nextBtn" class="btn" type="button">Next</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
